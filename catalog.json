@@ -940,6 +940,506 @@
       "action": "block",
       "reason": "Словарь канала: выражение в названии, включая маскировку",
       "source": "https://www.youtube.com/watch?v=C96MS-ipdDg"
+    },
+    {
+      "artists": "Nipsey Hussle",
+      "title": "Nipsey Hussle - Rap Niggas (Official Audio)",
+      "keys": [
+        "youtube:wcmnuAbGWbo"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=wcmnuAbGWbo"
+    },
+    {
+      "artists": "French Montana, Bobby Shmurda & Rowdy Rebel",
+      "title": "French Montana, Bobby Shmurda & Rowdy Rebel - Hot Nigga (Remix)",
+      "keys": [
+        "youtube:Dqq_tTCll-g"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=Dqq_tTCll-g"
+    },
+    {
+      "artists": "Jay-Z",
+      "title": "Jay Z | Aint No Nigga (Live 1998)",
+      "keys": [
+        "youtube:OtBTijwyJvQ"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=OtBTijwyJvQ"
+    },
+    {
+      "artists": "Jay-Z",
+      "title": "Nigga Please",
+      "keys": [
+        "youtube:oxM14ToBDjg"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=oxM14ToBDjg"
+    },
+    {
+      "artists": "Jay-Z",
+      "title": "Nigga Please",
+      "keys": [
+        "youtube:Azula3o9GIo"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=Azula3o9GIo"
+    },
+    {
+      "artists": "Jay-Z",
+      "title": "Jay Z - Nigga What, Nigga Who (Originator 99) - Live in Manchester UK - Magna Carta World Tour",
+      "keys": [
+        "youtube:x0tmVH9yuVw"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=x0tmVH9yuVw"
+    },
+    {
+      "artists": "Jay-Z",
+      "title": "“Nigga What, Nigga Who (Originator 99)”Featuring Big Jaz and Amil",
+      "keys": [
+        "youtube:ARG4LMPxvOw"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=ARG4LMPxvOw"
+    },
+    {
+      "artists": "Mani Miles",
+      "title": "Mani Miles -  Aint No Nigga ( Official Video)",
+      "keys": [
+        "youtube:aIhQEAT8ehQ"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=aIhQEAT8ehQ"
+    },
+    {
+      "artists": "2Pac",
+      "title": "Niggaz Nature",
+      "keys": [
+        "youtube:mORUP9o2uDs"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=mORUP9o2uDs"
+    },
+    {
+      "artists": "2Pac",
+      "title": "Niggaz Nature",
+      "keys": [
+        "youtube:kqS5m1NbjT4"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=kqS5m1NbjT4"
+    },
+    {
+      "artists": "2Pac",
+      "title": "Thug Nigga",
+      "keys": [
+        "youtube:TtfFZNcyFp8"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=TtfFZNcyFp8"
+    },
+    {
+      "artists": "2Pac",
+      "title": "Definition Of A Thug Nigga",
+      "keys": [
+        "youtube:r4ynXfDDLyA"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=r4ynXfDDLyA"
+    },
+    {
+      "artists": "2Pac",
+      "title": "2 PAC - MADE NIGGAZ (Death Row Verison)",
+      "keys": [
+        "youtube:uRKxb-3ANDs"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=uRKxb-3ANDs"
+    },
+    {
+      "artists": "2Pac",
+      "title": "2pac Ft Leslie & Amine - Niggaz Nature (Sobri-Mix) *25o0*",
+      "keys": [
+        "youtube:Sst45WSOFgE"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=Sst45WSOFgE"
+    },
+    {
+      "artists": "Scarface",
+      "title": "Scarface - Snitch Nigga (50 Cent Diss) Lyrics",
+      "keys": [
+        "youtube:QkKHhBtsDWU"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=QkKHhBtsDWU"
+    },
+    {
+      "artists": "N.W.A.",
+      "title": "Real Niggaz",
+      "keys": [
+        "youtube:Ll7FB_C2UM8"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=Ll7FB_C2UM8"
+    },
+    {
+      "artists": "N.W.A.",
+      "title": "Real Niggaz",
+      "keys": [
+        "youtube:dOP5BgkTqak"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=dOP5BgkTqak"
+    },
+    {
+      "artists": "Boosie Badazz",
+      "title": "Boosie Badazz \"Real Nigga\" (WSHH Exclusive - Official Music Video)",
+      "keys": [
+        "youtube:ZX5o2cHKGk8"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=ZX5o2cHKGk8"
+    },
+    {
+      "artists": "Lil Durk",
+      "title": "Street Nigga",
+      "keys": [
+        "youtube:FT1Pyxr4jX4"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=FT1Pyxr4jX4"
+    },
+    {
+      "artists": "Lil Durk",
+      "title": "Lil Durk - Street Nigga [Prod by DJ L] (Official Audio)",
+      "keys": [
+        "youtube:mEeTsx8Tfck"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=mEeTsx8Tfck"
+    },
+    {
+      "artists": "Mike WiLL Made-It & Future",
+      "title": "Rich Nigga Talk",
+      "keys": [
+        "youtube:UViN059Zqag"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=UViN059Zqag"
+    },
+    {
+      "artists": "YoungBoy Never Broke Again",
+      "title": "YoungBoy Never Broke Again - Rich Nigga (feat. Lil Uzi Vert) [Official Audio]",
+      "keys": [
+        "youtube:5z-fjVGLGAk"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=5z-fjVGLGAk"
+    },
+    {
+      "artists": "YoungBoy Never Broke Again",
+      "title": "NBA YoungBoy - Rich Nigga Problems",
+      "keys": [
+        "youtube:uDsxdJmGD2E"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=uDsxdJmGD2E"
+    },
+    {
+      "artists": "Jay-Z & Kanye West",
+      "title": "Jay-Z & Kanye West ft. Drake & Offset - Ni**as in Paris (Remix)",
+      "keys": [
+        "youtube:DQr8Y118vpo"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=DQr8Y118vpo"
+    },
+    {
+      "artists": "Jay-Z & Kanye West",
+      "title": "Kanye West, JAY-Z - Ni**as In Paris ft. Drake, J. Cole, Eminem (Remix)",
+      "keys": [
+        "youtube:Xcdf5nS-qOA"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=Xcdf5nS-qOA"
+    },
+    {
+      "artists": "Jay-Z & Kanye West",
+      "title": "Niggas In Paris / Jay-Z & Kanye West",
+      "keys": [
+        "youtube:BxXOhc8rZ_E"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=BxXOhc8rZ_E"
+    },
+    {
+      "artists": "Rick Ross",
+      "title": "Rich Nigga Lifestyle",
+      "keys": [
+        "youtube:Mmtv5xl5cyw"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=Mmtv5xl5cyw"
+    },
+    {
+      "artists": "Tee Grizzley",
+      "title": "Tee Grizzley - Real Niggas [Official Audio]",
+      "keys": [
+        "youtube:JOOTIsYnAZs"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=JOOTIsYnAZs"
+    },
+    {
+      "artists": "Yo Gotti",
+      "title": "Yo Gotti \"Real Niggas\" Official Video",
+      "keys": [
+        "youtube:MJ7WDF3X-U8"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=MJ7WDF3X-U8"
+    },
+    {
+      "artists": "T.I.",
+      "title": "Real Nigga",
+      "keys": [
+        "youtube:JyGoQpTWDGY"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=JyGoQpTWDGY"
+    },
+    {
+      "artists": "Hacktivist",
+      "title": "Hacktivist - NIGGAS IN PARIS [Jay Z & Kanye West Cover] Official Promo Video",
+      "keys": [
+        "youtube:XDtP3yFZQow"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=XDtP3yFZQow"
+    },
+    {
+      "artists": "Dr. Dre",
+      "title": "Dr Dre-The Day the Niggaz Took Over",
+      "keys": [
+        "youtube:ylPEeg1fLME"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=ylPEeg1fLME"
+    },
+    {
+      "artists": "Snoop Dogg",
+      "title": "Snoop Dogg For All My Niggaz & Bitches(feat. Kurupt, Daz, Rage)",
+      "keys": [
+        "youtube:exbAxES6ZsE"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=exbAxES6ZsE"
+    },
+    {
+      "artists": "Snoop Dogg",
+      "title": "Snoop Doggy Dogg - For All My Niggaz & Bitches (feat. Tha Dogg Pound & The Lady of Rage)",
+      "keys": [
+        "youtube:2BtV7tf3ZEc"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=2BtV7tf3ZEc"
+    },
+    {
+      "artists": "2Pac, DMX, The Notorious B.I.G. & Guru",
+      "title": "2Pac,DMX,Notorious Big,Guru - Real Niggaz (Music Video 2026) (Ambulance Movie) BoomBap,NY,LA,90,Rap",
+      "keys": [
+        "youtube:ABra2NWnIgw"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=ABra2NWnIgw"
+    },
+    {
+      "artists": "Nas",
+      "title": "Nas - Black President (Nigger) (Untitled)",
+      "keys": [
+        "youtube:5w3OMNJrJms"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=5w3OMNJrJms"
+    },
+    {
+      "artists": "Nas",
+      "title": "Nas - Last Real Nigga Alive",
+      "keys": [
+        "youtube:kcgEUJ3rTK8"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=kcgEUJ3rTK8"
+    },
+    {
+      "artists": "The Notorious B.I.G.",
+      "title": "Niggas Bleed (2007 Remaster)",
+      "keys": [
+        "youtube:lL_5RVPs-v8"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=lL_5RVPs-v8"
+    },
+    {
+      "artists": "The Notorious B.I.G.",
+      "title": "Niggas Bleed (2005 Remaster)",
+      "keys": [
+        "youtube:nb_ak4uAHfg"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=nb_ak4uAHfg"
+    },
+    {
+      "artists": "KRS-One",
+      "title": "KRS-One - House Nigga",
+      "keys": [
+        "youtube:-SLy_1laAFY"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=-SLy_1laAFY"
+    },
+    {
+      "artists": "Ice-T",
+      "title": "Straight Up Nigga",
+      "keys": [
+        "youtube:u_cwwc9-3Eo"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=u_cwwc9-3Eo"
+    },
+    {
+      "artists": "The Notorious B.I.G. & 50 Cent",
+      "title": "Notorious B.I.G. feat. 50 Cent - Realest Niggas",
+      "keys": [
+        "youtube:BZO_LXrdVT0"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=BZO_LXrdVT0"
+    },
+    {
+      "artists": "Kodak Black",
+      "title": "Kodak Black - Nann Nigga ft. Taylor So Made [Official Music Video]",
+      "keys": [
+        "youtube:vPQ-LPGFTes"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=vPQ-LPGFTes"
+    },
+    {
+      "artists": "Kodak Black",
+      "title": "Kodak Black - Nann Nigga ft. Just Brittany [Official Music Video]",
+      "keys": [
+        "youtube:q4NkLwZdawc"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=q4NkLwZdawc"
+    },
+    {
+      "artists": "Migos",
+      "title": "Migos - Rich Nigga Still Trappin' (Back To The Bando)",
+      "keys": [
+        "youtube:1UdY0D7Sol8"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=1UdY0D7Sol8"
+    },
+    {
+      "artists": "Александра Кругленькая feat. ХЗВ",
+      "title": "8 раз Пидарас из Тиндера - Александра Кругленькая feat. ХЗВ / ХЗВ-гараж LIVE КЛІП",
+      "keys": [
+        "youtube:7UipWyVFjXA"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=7UipWyVFjXA"
+    },
+    {
+      "artists": "Ломовой",
+      "title": "Ваня - пидарас",
+      "keys": [
+        "youtube:E6x1yu4OxkY"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=E6x1yu4OxkY"
+    },
+    {
+      "artists": "Big Russian Boss & Young P&H",
+      "title": "Ты пидр! (feat. Young P&H)",
+      "keys": [
+        "youtube:tE_N2D3t3eA"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=tE_N2D3t3eA"
+    },
+    {
+      "artists": "Руж Янг",
+      "title": "Руж Янг – Пидр (Dark Disco)",
+      "keys": [
+        "youtube:halxqhnTFyA"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=halxqhnTFyA"
+    },
+    {
+      "artists": "Ленинград",
+      "title": "Выборы! Выборы! Кандидаты - пидоры!",
+      "keys": [
+        "youtube:1CLBANCVHTw"
+      ],
+      "action": "block",
+      "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=1CLBANCVHTw"
     }
   ],
   "review": [
@@ -1022,6 +1522,282 @@
       "artists": "Ленинград",
       "title": "Выборы",
       "source": "https://www.youtube.com/watch?v=bsrDcuBeb74"
+    },
+    {
+      "artists": "Kendrick Lamar",
+      "title": "m.A.A.d city",
+      "source": "https://www.nme.com/news/music/kendrick-lamar-interrupts-white-fan-for-rapping-n-word-onstage-2321943",
+      "reason": "Проверить редакцию на наличие расового оскорбления"
+    },
+    {
+      "artists": "Kanye West",
+      "title": "Gold Digger",
+      "source": "https://www.latimes.com/archives/la-xpm-2005-dec-05-et-kanye5-story.html",
+      "reason": "Проверить редакцию на наличие расового оскорбления"
+    },
+    {
+      "artists": "Jay-Z",
+      "title": "The Story of O.J.",
+      "source": "https://journals.uc.edu/index.php/mrf/article/download/8246/6658/10471#page=33",
+      "reason": "Проверить редакцию на наличие расового оскорбления"
+    },
+    {
+      "artists": "Lil Dicky",
+      "title": "Freaky Friday",
+      "source": "https://stereogum.com/1988541/lil-dicky-is-making-a-career-out-of-being-charismatic-and-problematic-in-equal-measure/columns/the-week-in-pop",
+      "reason": "Проверить редакцию на наличие расового оскорбления"
+    },
+    {
+      "artists": "Cardi B",
+      "title": "Bodak Yellow",
+      "source": "https://www.sbs.com.au/news/article/victorias-secret-models-spark-anger-after-singing-racial-slur/q6w99jpwn",
+      "reason": "Проверить редакцию на наличие расового оскорбления"
+    },
+    {
+      "artists": "Doja Cat",
+      "title": "Dindu Nuffin",
+      "source": "https://www.thelineofbestfit.com/news/latest-news/doja-cat-shares-statement-responding-to-racism-allegations",
+      "reason": "Проверить спорное выражение в названии"
+    },
+    {
+      "artists": "Kendrick Lamar",
+      "title": "Not Like Us",
+      "source": "https://www.washingtonpost.com/style/2025/02/08/super-bowl-halftime-show-lyrics-profanity-kendrick-lamar/",
+      "reason": "Проверить редакцию на наличие расового оскорбления"
+    },
+    {
+      "artists": "Drake",
+      "title": "Marvins Room",
+      "source": "https://spilled.gg/cinna-music-bonnie-drake-lyric/",
+      "reason": "Проверить редакцию на наличие расового оскорбления"
+    },
+    {
+      "artists": "Kanye West",
+      "title": "All Day",
+      "source": "https://www.theguardian.com/media/2015/may/05/kanye-west-n-word-brits-ofcom",
+      "reason": "Проверить редакцию на наличие расового оскорбления"
+    },
+    {
+      "artists": "Kanye West",
+      "title": "New Slaves",
+      "source": "https://www.theblaze.com/news/2013/05/19/kanye-west-drops-the-n-word-while-performing-new-slaves-and-black-skinhead-on-snl",
+      "reason": "Проверить редакцию на наличие расового оскорбления"
+    },
+    {
+      "artists": "Kanye West",
+      "title": "Black Skinhead",
+      "source": "https://www.theblaze.com/news/2013/05/19/kanye-west-drops-the-n-word-while-performing-new-slaves-and-black-skinhead-on-snl",
+      "reason": "Проверить редакцию на наличие расового оскорбления"
+    },
+    {
+      "artists": "Black Eyed Peas",
+      "title": "Let's Get Retarded",
+      "source": "https://www.bsa.govt.nz/decisions/all-decisions/watts-and-canwest-radioworks-ltd-2004-105/",
+      "reason": "Проверить название и редакцию на эйблистскую лексику"
+    },
+    {
+      "artists": "50 Cent",
+      "title": "In Da Club",
+      "source": "https://www.ofcom.org.uk/siteassets/resources/documents/about-ofcom/bulletins/broadcast-bulletins/2017/issue-337-broadcast-on-demand-bulletin.pdf?v=322719#page=7",
+      "reason": "Проверить редакцию на наличие расового оскорбления"
+    },
+    {
+      "artists": "Ye",
+      "title": "Heil Hitler",
+      "source": "https://www.adl.org/resources/article/ye-kanye-west-what-you-need-know",
+      "reason": "Проверить содержание на нацистскую пропаганду"
+    },
+    {
+      "artists": "Korn",
+      "title": "Faget",
+      "source": "https://en.wikipedia.org/wiki/Faget_%28song%29",
+      "reason": "Песня о травле. Проверить редакцию на гомофобные оскорбления"
+    },
+    {
+      "artists": "Eminem",
+      "title": "Criminal",
+      "source": "https://www.queerty.com/is-eminem-homophobic-20220627/",
+      "reason": "Проверить на гомофобные оскорбления"
+    },
+    {
+      "artists": "Eminem",
+      "title": "My Name Is",
+      "source": "https://en.wikipedia.org/wiki/My_Name_Is",
+      "reason": "Проверить раннюю редакцию на гомофобные оскорбления"
+    },
+    {
+      "artists": "Karan Aujla",
+      "title": "Gangsta",
+      "source": "https://www.ofcom.org.uk/__data/assets/pdf_file/0024/252681/Urban-Asian%2C-Sabras-Radio%2C-12-June-2022-Decision.pdf#page=3",
+      "reason": "Проверить редакцию на наличие расового оскорбления"
+    },
+    {
+      "artists": "Eminem",
+      "title": "Walk on Water",
+      "source": "https://www.ofcom.org.uk/siteassets/resources/documents/about-ofcom/bulletins/broadcast-bulletins/2019/issue-383-of-ofcoms-broadcast-and-on-demand-bulletin.pdf?v=324094#page=82",
+      "reason": "Проверить редакцию на эйблистскую лексику"
+    },
+    {
+      "artists": "DaBaby",
+      "title": "Rockstar",
+      "source": "https://www.cbsnews.com/news/hannah-brown-apologizes-n-word-instagram-live/",
+      "reason": "Проверить редакцию на наличие расового оскорбления"
+    },
+    {
+      "artists": "Fugees",
+      "title": "Ready or Not",
+      "source": "https://www.cbsnews.com/news/gina-rodriguez-apologizes-for-singing-n-word-fugees-song-instagram-today-2019-10-15/",
+      "reason": "Проверить редакцию на наличие расового оскорбления"
+    },
+    {
+      "artists": "Tyler, The Creator",
+      "title": "Fish",
+      "source": "https://www.cbsnews.com/news/billie-eilish-apologizes-mouthing-racial-slur/",
+      "reason": "Проверить редакцию на наличие расового оскорбления"
+    },
+    {
+      "artists": "Nelly",
+      "title": "Get Like Me",
+      "source": "https://www.allkpop.com/article/2016/11/aoas-jimin-apologizes-for-saying-the-n-word",
+      "reason": "Проверить редакцию на наличие расового оскорбления"
+    },
+    {
+      "artists": "SZA",
+      "title": "Love Galore",
+      "source": "https://www.koreajoongangdaily.com/entertainment/aespas-giselle-apologizes-for-mouthing-racial-slur/10149998",
+      "reason": "Проверить редакцию на наличие расового оскорбления"
+    },
+    {
+      "artists": "Roddy Ricch",
+      "title": "The Box",
+      "source": "https://www.revolt.tv/article/2022-07-11/179711/black-twitter-stunned-after-white-fans-rap-the-n-word-at-roddy-ricch-show",
+      "reason": "Проверить редакцию на наличие расового оскорбления"
+    },
+    {
+      "artists": "Sheck Wes",
+      "title": "Mo Bamba",
+      "source": "https://newsone.com/3843996/baylor-sorority-n-word-video/",
+      "reason": "Проверить редакцию на наличие расового оскорбления"
+    },
+    {
+      "artists": "Meek Mill",
+      "title": "Dreams and Nightmares",
+      "source": "https://www.athleticbusiness.com/operations/legal/article/15156481/cheer-team-suspended-over-racist-snapchat-video",
+      "reason": "Проверить редакцию на наличие расового оскорбления"
+    },
+    {
+      "artists": "Jay-Z",
+      "title": "Empire State of Mind",
+      "source": "https://www.inquirer.com/philly/hp/talk/20091029_Dan_Gross__Jay-Z_to_tone_down_his_act.html",
+      "reason": "Проверить редакцию на наличие расового оскорбления"
+    },
+    {
+      "artists": "Kendrick Lamar",
+      "title": "HUMBLE.",
+      "source": "https://www.thefader.com/2023/09/11/kendrick-lamar-polish-singer-blackface",
+      "reason": "Проверить редакцию на наличие расового оскорбления"
+    },
+    {
+      "artists": "Семён Слепаков",
+      "title": "Хочу хача",
+      "source": "https://www.kvner.ru/news/spletni/blogpost/6557",
+      "reason": "Проверить этническое оскорбление в названии"
+    },
+    {
+      "artists": "Коррозия металла",
+      "title": "Бей чертей",
+      "source": "https://www.interfax.ru/russia/331344",
+      "reason": "Проверить на призывы к насилию и язык вражды"
+    },
+    {
+      "artists": "Ленинград",
+      "title": "Выбора",
+      "source": "https://song-story.ru/vybora-den-vyborov/",
+      "reason": "Вариант названия песни «Выборы» из фильма «День выборов»",
+      "aliasOf": "Ленинград — Выборы"
+    },
+    {
+      "artists": "Kanye West",
+      "title": "Heil Hitler",
+      "source": "https://www.adl.org/resources/article/ye-kanye-west-what-you-need-know",
+      "reason": "Проверить содержание на нацистскую пропаганду",
+      "aliasOf": "Ye — Heil Hitler"
+    },
+    {
+      "artists": "The Black Eyed Peas",
+      "title": "Let's Get Retarded",
+      "source": "https://www.bsa.govt.nz/decisions/all-decisions/watts-and-canwest-radioworks-ltd-2004-105/",
+      "reason": "Проверить название и редакцию на эйблистскую лексику",
+      "aliasOf": "Black Eyed Peas — Let's Get Retarded"
+    },
+    {
+      "artists": "Karan Aujla, YG",
+      "title": "Gangsta",
+      "source": "https://www.ofcom.org.uk/__data/assets/pdf_file/0024/252681/Urban-Asian%2C-Sabras-Radio%2C-12-June-2022-Decision.pdf#page=3",
+      "reason": "Проверить редакцию на наличие расового оскорбления",
+      "aliasOf": "Karan Aujla — Gangsta"
+    },
+    {
+      "artists": "Kendrick Lamar, MC Eiht",
+      "title": "m.A.A.d city",
+      "source": "https://www.nme.com/news/music/kendrick-lamar-interrupts-white-fan-for-rapping-n-word-onstage-2321943",
+      "reason": "Проверить редакцию на наличие расового оскорбления",
+      "aliasOf": "Kendrick Lamar — m.A.A.d city"
+    },
+    {
+      "artists": "Jay-Z, Alicia Keys",
+      "title": "Empire State of Mind",
+      "source": "https://www.inquirer.com/philly/hp/talk/20091029_Dan_Gross__Jay-Z_to_tone_down_his_act.html",
+      "reason": "Проверить редакцию на наличие расового оскорбления",
+      "aliasOf": "Jay-Z — Empire State of Mind"
+    },
+    {
+      "artists": "DaBaby, Roddy Ricch",
+      "title": "Rockstar",
+      "source": "https://www.cbsnews.com/news/hannah-brown-apologizes-n-word-instagram-live/?ftag=CNM-00-10aab4i",
+      "reason": "Проверить редакцию на наличие расового оскорбления",
+      "aliasOf": "DaBaby — Rockstar"
+    },
+    {
+      "artists": "Lil Dicky, Chris Brown",
+      "title": "Freaky Friday",
+      "source": "https://stereogum.com/1988541/lil-dicky-is-making-a-career-out-of-being-charismatic-and-problematic-in-equal-measure/columns/the-week-in-pop",
+      "reason": "Проверить редакцию на наличие расового оскорбления",
+      "aliasOf": "Lil Dicky — Freaky Friday"
+    },
+    {
+      "artists": "SZA, Travis Scott",
+      "title": "Love Galore",
+      "source": "https://www.koreajoongangdaily.com/entertainment/aespas-giselle-apologizes-for-mouthing-racial-slur/10149998",
+      "reason": "Проверить редакцию на наличие расового оскорбления",
+      "aliasOf": "SZA — Love Galore"
+    },
+    {
+      "artists": "Kanye West, Jamie Foxx",
+      "title": "Gold Digger",
+      "source": "https://www.latimes.com/archives/la-xpm-2005-dec-05-et-kanye5-story.html",
+      "reason": "Проверить редакцию на наличие расового оскорбления",
+      "aliasOf": "Kanye West — Gold Digger"
+    },
+    {
+      "artists": "Eminem, Beyoncé",
+      "title": "Walk on Water",
+      "source": "https://www.ofcom.org.uk/siteassets/resources/documents/about-ofcom/bulletins/broadcast-bulletins/2019/issue-383-of-ofcoms-broadcast-and-on-demand-bulletin.pdf?v=324094#page=82",
+      "reason": "Проверить редакцию на эйблистскую лексику",
+      "aliasOf": "Eminem — Walk on Water"
+    },
+    {
+      "artists": "Сергей Шнуров",
+      "title": "Выбора",
+      "source": "https://song-story.ru/vybora-den-vyborov/",
+      "reason": "Вариант названия песни «Выборы» из фильма «День выборов»",
+      "aliasOf": "Ленинград — Выбора"
+    },
+    {
+      "artists": "Сергей Шнуров",
+      "title": "Выборы",
+      "source": "https://www.youtube.com/watch?v=bsrDcuBeb74",
+      "aliasOf": "Ленинград — Выборы"
     }
   ]
 }

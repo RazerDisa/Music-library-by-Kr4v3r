@@ -49,3 +49,18 @@ test('approved ID wins over version check',()=>{
   const guard=createGuard({...catalog,tracks:[...catalog.tracks,clean]})
   assert.equal(guard({...clean,key:'test:1'}).action,'allow')
 })
+test('review aliases are unique and refer to a known work',()=>{
+  const keys=new Set(catalog.review.map(r=>r.artists+' — '+r.title))
+  assert.equal(keys.size,catalog.review.length)
+  for(const r of catalog.review) if(r.aliasOf) assert.ok(keys.has(r.aliasOf),r.aliasOf)
+})
+test('version checks respect artist identity, credits and spelling',()=>{
+  assert.equal(probe('Семен Слепаков','Хочу хача'),'review')
+  assert.equal(probe('Ленинград','Выбора (Клип)'),'review')
+  assert.equal(probe('DaBaby, Roddy Ricch','ROCKSTAR (Clean Edit)'),'review')
+  assert.equal(probe('Nickelback','Rockstar'),'unknown')
+  assert.equal(probe('50 Cent','In Da Club (Radio Edit)'),'review')
+  assert.equal(probe('Другой исполнитель','In Da Club'),'unknown')
+  assert.equal(probe('JAY-Z, Alicia Keys','Empire State Of Mind'),'review')
+  assert.equal(probe('Канал','Kendrick Lamar — Not Like Us (Official Video)'),'review')
+})
