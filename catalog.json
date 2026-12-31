@@ -1560,6 +1560,146 @@
       "action": "block",
       "reason": "Оскорбительное выражение или его маскировка в названии загрузки",
       "source": "https://www.youtube.com/watch?v=BELb--LlvXc"
+    },
+    {
+      "artists": "Three 6 Mafia",
+      "title": "Niggaz Aint Barin Dat",
+      "keys": [
+        "youtube:C5fwP6pYXtk"
+      ],
+      "action": "block",
+      "reason": "Оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=C5fwP6pYXtk"
+    },
+    {
+      "artists": "Three 6 Mafia",
+      "title": "Gangsta Niggaz",
+      "keys": [
+        "youtube:_BfDfKTfveM"
+      ],
+      "action": "block",
+      "reason": "Оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=_BfDfKTfveM"
+    },
+    {
+      "artists": "Jay-Z & Kanye West",
+      "title": "Niggas In Paris (RAYZEN Hardstyle Remix) [RAWTEMPO]",
+      "keys": [
+        "youtube:nss58SGNTQk"
+      ],
+      "action": "block",
+      "reason": "Оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=nss58SGNTQk"
+    },
+    {
+      "artists": "Jay-Z",
+      "title": "Jay-Z-Niggas In Paris (slowed)",
+      "keys": [
+        "youtube:XuGZBXhyLjU"
+      ],
+      "action": "block",
+      "reason": "Оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=XuGZBXhyLjU"
+    },
+    {
+      "artists": "UZNORU",
+      "title": "Выборы Выборы Кандидаты - пидоры",
+      "keys": [
+        "youtube:9h4fFhRfi6k"
+      ],
+      "action": "block",
+      "reason": "Оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=9h4fFhRfi6k"
+    },
+    {
+      "artists": "Bobby Shmurda",
+      "title": "Hot Nigga (Caked Up Remix)",
+      "keys": [
+        "youtube:jAqO-BlCwJ8"
+      ],
+      "action": "block",
+      "reason": "Оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=jAqO-BlCwJ8"
+    },
+    {
+      "artists": "2Pac ft. Eminem & Biggie Smalls",
+      "title": "50 Niggaz (Junior Dj Remix)",
+      "keys": [
+        "youtube:Ik6oaUL_FCs"
+      ],
+      "action": "block",
+      "reason": "Оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=Ik6oaUL_FCs"
+    },
+    {
+      "artists": "2Pac, Ice Cube, Dr. Dre ft Tech N9ne, Nas",
+      "title": "THUG NIGGAZ - 2Pac, Ice Cube, Dr, Dre ft Tech N9ne, Nas -  HipHop Remix  2024",
+      "keys": [
+        "youtube:neOA0TpVUjo"
+      ],
+      "action": "block",
+      "reason": "Оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=neOA0TpVUjo"
+    },
+    {
+      "artists": "Vindaloo Singh",
+      "title": "Niggas in Paris ( Funny Indian Remix) - Vindaloo Singh",
+      "keys": [
+        "youtube:S_C4S4rnvuo"
+      ],
+      "action": "block",
+      "reason": "Оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=S_C4S4rnvuo"
+    },
+    {
+      "artists": "Young Jeezy",
+      "title": "Niggas In Paris Young Jeezy Remix",
+      "keys": [
+        "youtube:aDYgExelYKY"
+      ],
+      "action": "block",
+      "reason": "Оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=aDYgExelYKY"
+    },
+    {
+      "artists": "B.o.B",
+      "title": "Good Nigger Sticker (Official Video)",
+      "keys": [
+        "youtube:xli7QD4QPIY"
+      ],
+      "action": "block",
+      "reason": "Оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=xli7QD4QPIY"
+    },
+    {
+      "artists": "YG",
+      "title": "My Nigga ft. Jeezy, Rich Homie Quan (Slowed To Perfection)",
+      "keys": [
+        "youtube:0M_CXMFrYYA"
+      ],
+      "action": "block",
+      "reason": "Оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=0M_CXMFrYYA"
+    },
+    {
+      "artists": "Jay-Z & Kanye West",
+      "title": "Niggas in Paris (Bass Boosted)",
+      "keys": [
+        "youtube:75_NjDCbvVI"
+      ],
+      "action": "block",
+      "reason": "Оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=75_NjDCbvVI"
+    },
+    {
+      "artists": "Jay Z ft Kanye West",
+      "title": "Ni**as In Paris [Bass Boosted]",
+      "keys": [
+        "youtube:qQGgI76ZTgA"
+      ],
+      "action": "block",
+      "reason": "Оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=qQGgI76ZTgA"
     }
   ],
   "review": [
@@ -2050,6 +2190,48 @@
       "title": "Дессар пидарас",
       "source": "https://www.youtube.com/watch?v=aZGaJJBcnds",
       "reason": "Проверьте оскорбительную лексику в названии и её отображение в эфире."
+    },
+    {
+      "artists": "YG",
+      "title": "Meet the Flockers",
+      "source": "https://au.rollingstone.com/music/music-news/ygs-meet-the-flockers-removed-anti-asian-lyrics-24850",
+      "reason": "Проверьте версию из-за этнических стереотипов в тексте."
+    },
+    {
+      "artists": "Wiz Khalifa",
+      "title": "Hot Now",
+      "source": "https://www.koreatimes.co.kr/entertainment/k-pop/20180716/us-rapper-wiz-khalifa-in-hot-water-over-offensive-lyrics-to-koreans",
+      "reason": "Проверьте версию из-за этнических стереотипов в тексте."
+    },
+    {
+      "artists": "Buju Banton",
+      "title": "Boom Bye Bye",
+      "source": "https://www.theguardian.com/music/2024/oct/02/spotify-homophobic-jamaican-dancehall-capleton-sizzla",
+      "reason": "Проверьте версию из-за сообщений о гомофобной лексике."
+    },
+    {
+      "artists": "Elephant Man",
+      "title": "Nuh Like",
+      "source": "https://www.theguardian.com/music/2024/oct/02/spotify-homophobic-jamaican-dancehall-capleton-sizzla",
+      "reason": "Проверьте версию из-за сообщений о гомофобной лексике."
+    },
+    {
+      "artists": "Elephant Man",
+      "title": "Log On",
+      "source": "https://www.theguardian.com/media/2002/aug/30/broadcasting.bbc",
+      "reason": "Проверьте версию из-за сообщений о гомофобной лексике."
+    },
+    {
+      "artists": "Capleton",
+      "title": "Burn Out Da Chi Chi",
+      "source": "https://www.theguardian.com/media/2002/aug/29/bbc.digitalmedia",
+      "reason": "Проверьте версию из-за сообщений о гомофобной лексике."
+    },
+    {
+      "artists": "Weird Al Yankovic",
+      "title": "Word Crimes",
+      "source": "https://languagelog.ldc.upenn.edu/nll/?p=13552",
+      "reason": "Проверьте версию из-за оскорбительного обозначения инвалидности."
     }
   ]
 }
