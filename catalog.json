@@ -1790,6 +1790,16 @@
       "action": "block",
       "reason": "HUNTER · словарное совпадение в названии загрузки",
       "source": "https://www.youtube.com/watch?v=OP6-tjm6FW4"
+    },
+    {
+      "artists": "Nozzy-E",
+      "title": "2Pac - Made N*ggaz Ft. Bone Thugs, Eazy E & Gangsta Dresta (DJ Armz)",
+      "keys": [
+        "youtube:T4ZwNaOEviQ"
+      ],
+      "action": "block",
+      "reason": "HUNTER · подтверждено модератором",
+      "source": "https://www.youtube.com/watch?v=T4ZwNaOEviQ"
     }
   ],
   "review": [
