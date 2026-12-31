@@ -1700,6 +1700,96 @@
       "action": "block",
       "reason": "Оскорбительное выражение или его маскировка в названии загрузки",
       "source": "https://www.youtube.com/watch?v=qQGgI76ZTgA"
+    },
+    {
+      "artists": "Layzie Bone of Bone thugs-n-harmony",
+      "title": "\"Niggaz\" - Bone thugs n harmony",
+      "keys": [
+        "youtube:ALGHcPIoafU"
+      ],
+      "action": "block",
+      "reason": "HUNTER · словарное совпадение в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=ALGHcPIoafU"
+    },
+    {
+      "artists": "TIOfficialTV",
+      "title": "T.I. - Niggas In Paris (Remix) [Ft. Jay-Z & Kanye West]",
+      "keys": [
+        "youtube:2vIGazA67rU"
+      ],
+      "action": "block",
+      "reason": "HUNTER · словарное совпадение в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=2vIGazA67rU"
+    },
+    {
+      "artists": "DJ Wich",
+      "title": "NIGGAS IN SEPARIS / MASHUP",
+      "keys": [
+        "youtube:AcjZdIugNGE"
+      ],
+      "action": "block",
+      "reason": "HUNTER · словарное совпадение в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=AcjZdIugNGE"
+    },
+    {
+      "artists": "TheLittleLemonMusic",
+      "title": "Jay-Z & Kanye West - Niggas in Paris - Watch the Throne",
+      "keys": [
+        "youtube:fbFnF-86eYs"
+      ],
+      "action": "block",
+      "reason": "HUNTER · словарное совпадение в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=fbFnF-86eYs"
+    },
+    {
+      "artists": "Olivier Melmoth",
+      "title": "Watch The Throne Tour - Paris Bercy - June 18 2012 - Niggas in Paris",
+      "keys": [
+        "youtube:P646KUCkxCU"
+      ],
+      "action": "block",
+      "reason": "HUNTER · словарное совпадение в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=P646KUCkxCU"
+    },
+    {
+      "artists": "KTG - Keep The Game",
+      "title": "YG - My Nigga (Extended Remix)",
+      "keys": [
+        "youtube:Qg4Tifsp38c"
+      ],
+      "action": "block",
+      "reason": "HUNTER · словарное совпадение в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=Qg4Tifsp38c"
+    },
+    {
+      "artists": "tha.m.hack.v2",
+      "title": "Bobby Shmurda - Hot Nigga (SLOWED.REVERB)",
+      "keys": [
+        "youtube:KysmshXzhA4"
+      ],
+      "action": "block",
+      "reason": "HUNTER · словарное совпадение в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=KysmshXzhA4"
+    },
+    {
+      "artists": "RED SCARECROW",
+      "title": "Bobby Shmurda - Hot Nigga (Slowed)",
+      "keys": [
+        "youtube:BEei2_tHJXY"
+      ],
+      "action": "block",
+      "reason": "HUNTER · словарное совпадение в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=BEei2_tHJXY"
+    },
+    {
+      "artists": "NaaNder",
+      "title": "Смешарики - мне говорят что пидор я  (песня)",
+      "keys": [
+        "youtube:OP6-tjm6FW4"
+      ],
+      "action": "block",
+      "reason": "HUNTER · словарное совпадение в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=OP6-tjm6FW4"
     }
   ],
   "review": [

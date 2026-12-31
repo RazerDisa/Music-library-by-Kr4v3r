@@ -1,0 +1,41 @@
+name: SoundGuard HUNTER
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/hunter.yml'
+      - 'hunter/**'
+permissions:
+  contents: write
+concurrency:
+  group: soundguard-hunter
+  cancel-in-progress: false
+jobs:
+  scan:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node --test
+      - name: Discover and reconcile
+        run: node hunter/run.js
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      - run: node --test
+      - name: Publish tested data only
+        run: |
+          git add -- catalog.json hunter/quarantine.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'HUNTER · обновление каталога и карантина'
+          git push origin HEAD:main

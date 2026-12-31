@@ -1,0 +1,37 @@
+{
+  "pending": [
+    {
+      "id": "T4ZwNaOEviQ",
+      "title": "2Pac - Made N*ggaz Ft. Bone Thugs, Eazy E & Gangsta Dresta (DJ Armz)",
+      "artists": "Nozzy-E",
+      "source": "https://www.youtube.com/watch?v=T4ZwNaOEviQ",
+      "reason": "mask",
+      "decision": "pending"
+    },
+    {
+      "id": "JRDgihVDEko",
+      "title": "Dire Straits - Money For Nothing",
+      "artists": "Destin D'Silva",
+      "source": "https://www.youtube.com/watch?v=JRDgihVDEko",
+      "reason": "similar-recording",
+      "decision": "pending"
+    },
+    {
+      "id": "wTP2RUD_cL0",
+      "title": "Dire Straits - Money For Nothing (Official Music Video)",
+      "artists": "Dire Straits",
+      "source": "https://www.youtube.com/watch?v=wTP2RUD_cL0",
+      "reason": "similar-recording",
+      "decision": "pending"
+    },
+    {
+      "id": "L_-38zOlUYI",
+      "title": "Miguel Phonk (Slowed + Reverb)",
+      "artists": "bro2real",
+      "source": "https://www.youtube.com/watch?v=L_-38zOlUYI",
+      "reason": "title-only",
+      "decision": "pending"
+    }
+  ],
+  "rejected": []
+}
