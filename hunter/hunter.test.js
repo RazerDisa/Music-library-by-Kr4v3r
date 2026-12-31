@@ -68,3 +68,24 @@ test('Nexus loads the result, blocks renamed video and keeps the cache',async t=
     assert.equal(instance.guard({key:'youtube:'+row.id,title:'renamed'}).action,'block')
   }
 })
+
+test('RSS survives MusicBrainz outage, confirms only relevant entries',async()=>{
+  const fetcher=async url=>{
+    if(url.includes('/feeds/')) return new Response('<feed><entry><yt:videoId>'+row.id+'</yt:videoId><title>'+row.title+'</title><author><name>Channel</name></author></entry></feed>')
+    if(url.includes('oembed')) return Response.json({title:row.title,author_name:row.artists})
+    return new Response('',{status:503})
+  }
+  const {found,stats}=await collect(fixture(),queue(),{fetcher,sleep:async()=>{}})
+  assert.equal(stats.failures['MusicBrainz HTTP 503'],4)
+  assert.equal(stats.feedVideos,4)
+  assert.deepEqual(found,[row])
+})
+
+test('Wikidata IDs alone cannot authorize blocking',async()=>{
+  const fetcher=async url=>url.includes('wikidata.org')?
+    Response.json({results:{bindings:[{video:{value:row.id}}]}}):new Response('',{status:403})
+  const {found,stats}=await collect(fixture(),queue(),{fetcher,sleep:async()=>{}})
+  assert.equal(stats.wikidata,1)
+  assert.equal(stats.confirmed,0)
+  assert.deepEqual(found,[])
+})
