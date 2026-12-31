@@ -1800,6 +1800,16 @@
       "action": "block",
       "reason": "HUNTER · подтверждено модератором",
       "source": "https://www.youtube.com/watch?v=T4ZwNaOEviQ"
+    },
+    {
+      "artists": "Destin D'Silva",
+      "title": "Dire Straits - Money For Nothing",
+      "keys": [
+        "youtube:JRDgihVDEko"
+      ],
+      "action": "block",
+      "reason": "HUNTER · подтверждено модератором",
+      "source": "https://www.youtube.com/watch?v=JRDgihVDEko"
     }
   ],
   "review": [
