@@ -64,3 +64,12 @@ test('version checks respect artist identity, credits and spelling',()=>{
   assert.equal(probe('JAY-Z, Alicia Keys','Empire State Of Mind'),'review')
   assert.equal(probe('Канал','Kendrick Lamar — Not Like Us (Official Video)'),'review')
 })
+
+test('phonk remix and meme aliases stay scoped to the artist',()=>{
+  assert.equal(probe('MC A-store','Miguel Phonk (Slowed)'), 'review')
+  assert.equal(probe('MC A-store','Miguel Miguel Phonk'), 'review')
+  assert.equal(probe("S'morez",'Young Fly On The Track'), 'review')
+  assert.equal(probe('DJ Asul','MATADORA'), 'unknown')
+  assert.equal(probe('Другой исполнитель','Miguel Phonk'), 'unknown')
+  assert.equal(live({key:'youtube:gcs4LIqpVXM',title:'Relax'}).action,'block')
+})

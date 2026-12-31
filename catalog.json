@@ -1440,6 +1440,126 @@
       "action": "block",
       "reason": "Правило канала: оскорбительное выражение или его маскировка в названии загрузки",
       "source": "https://www.youtube.com/watch?v=1CLBANCVHTw"
+    },
+    {
+      "artists": "MINUSUSHI",
+      "title": "NIGGA PHONK (feat. Victor Kopronov)",
+      "keys": [
+        "youtube:gcs4LIqpVXM"
+      ],
+      "action": "block",
+      "reason": "Оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=gcs4LIqpVXM"
+    },
+    {
+      "artists": "Nell",
+      "title": "Phonk A Nigga (Bonus Track)",
+      "keys": [
+        "youtube:hNFhsBEqUtk"
+      ],
+      "action": "block",
+      "reason": "Оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=hNFhsBEqUtk"
+    },
+    {
+      "artists": "Project Pat",
+      "title": "Weak Niggaz",
+      "keys": [
+        "youtube:zQOZECUEMMU"
+      ],
+      "action": "block",
+      "reason": "Оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=zQOZECUEMMU"
+    },
+    {
+      "artists": "Project Pat",
+      "title": "Y'all Niggaz Ain't No Killaz, Y'all Niggaz Some Hoes (Bass Boosted)",
+      "keys": [
+        "youtube:bV3thecISE4"
+      ],
+      "action": "block",
+      "reason": "Оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=bV3thecISE4"
+    },
+    {
+      "artists": "KP-PHONEX",
+      "title": "NIGGA BRAZILIAN PHONK (ORIGINAL SOUNDTRACK)",
+      "keys": [
+        "youtube:3HvRqtlfaME"
+      ],
+      "action": "block",
+      "reason": "Оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=3HvRqtlfaME"
+    },
+    {
+      "artists": "MC Дед Смазочник и Марфа Безуглая",
+      "title": "Пидорас Radiation Remix",
+      "keys": [
+        "youtube:kNT5UjVGYSU"
+      ],
+      "action": "block",
+      "reason": "Оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=kNT5UjVGYSU"
+    },
+    {
+      "artists": "PETROV",
+      "title": "Pidor",
+      "keys": [
+        "youtube:24nqQmoCrmA"
+      ],
+      "action": "block",
+      "reason": "Оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=24nqQmoCrmA"
+    },
+    {
+      "artists": "Mc Pidor",
+      "title": "Я пидор",
+      "keys": [
+        "youtube:PETzt9GXDK8"
+      ],
+      "action": "block",
+      "reason": "Оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=PETzt9GXDK8"
+    },
+    {
+      "artists": "SCHOKK",
+      "title": "Дессар пидарас",
+      "keys": [
+        "youtube:aZGaJJBcnds"
+      ],
+      "action": "block",
+      "reason": "Оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=aZGaJJBcnds"
+    },
+    {
+      "artists": "S'MOREZ",
+      "title": "WHERE DID YOU GO (Prod. By YUNGFLYXO X DJ NIGGER BEATS)",
+      "keys": [
+        "youtube:uJihqk7XIXY"
+      ],
+      "action": "block",
+      "reason": "Оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=uJihqk7XIXY"
+    },
+    {
+      "artists": "YG",
+      "title": "My Nigga (Remix)",
+      "keys": [
+        "youtube:I0Nlh6vlbE4"
+      ],
+      "action": "block",
+      "reason": "Оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=I0Nlh6vlbE4"
+    },
+    {
+      "artists": "Roblox Professionally HQ",
+      "title": "MONTAGEM N****R (N-WORD BRAZILLIAN PHONK)",
+      "keys": [
+        "youtube:BELb--LlvXc"
+      ],
+      "action": "block",
+      "reason": "Оскорбительное выражение или его маскировка в названии загрузки",
+      "source": "https://www.youtube.com/watch?v=BELb--LlvXc"
     }
   ],
   "review": [
@@ -1798,6 +1918,138 @@
       "title": "Выборы",
       "source": "https://www.youtube.com/watch?v=bsrDcuBeb74",
       "aliasOf": "Ленинград — Выборы"
+    },
+    {
+      "artists": "MC A-store",
+      "title": "Miguel Phonk",
+      "source": "https://knowyourmeme.com/memes/miguel-phonk",
+      "reason": "В публикации упоминается расовая лексика. Проверьте конкретную версию перед эфиром."
+    },
+    {
+      "artists": "MC A-store",
+      "title": "Miguel Miguel Phonk",
+      "source": "https://knowyourmeme.com/memes/miguel-phonk",
+      "reason": "В публикации упоминается расовая лексика. Проверьте конкретную версию перед эфиром.",
+      "aliasOf": "MC A-store — Miguel Phonk"
+    },
+    {
+      "artists": "MC A-store",
+      "title": "Miguel Miguel",
+      "source": "https://knowyourmeme.com/memes/miguel-phonk",
+      "reason": "В публикации упоминается расовая лексика. Проверьте конкретную версию перед эфиром.",
+      "aliasOf": "MC A-store — Miguel Phonk"
+    },
+    {
+      "artists": "S'morez",
+      "title": "Where Did You Go",
+      "source": "https://knowyourmeme.com/memes/young-fly-on-the-track-where-did-you-go-by-smorez",
+      "reason": "В публикации упоминается расовая лексика. Проверьте конкретную версию перед эфиром."
+    },
+    {
+      "artists": "S'morez",
+      "title": "Young Fly On The Track",
+      "source": "https://knowyourmeme.com/memes/young-fly-on-the-track-where-did-you-go-by-smorez",
+      "reason": "В публикации упоминается расовая лексика. Проверьте конкретную версию перед эфиром.",
+      "aliasOf": "S'morez — Where Did You Go"
+    },
+    {
+      "artists": "S'morez",
+      "title": "Plants Vs Zombies N Word Song Meme",
+      "source": "https://knowyourmeme.com/memes/young-fly-on-the-track-where-did-you-go-by-smorez",
+      "reason": "В публикации упоминается расовая лексика. Проверьте конкретную версию перед эфиром.",
+      "aliasOf": "S'morez — Where Did You Go"
+    },
+    {
+      "artists": "Doja Cat",
+      "title": "Ain't Shit",
+      "source": "https://madamenoire.com/1357555/doja-cat-white-fans-n-word-scarlet-tour-nebraska/",
+      "reason": "В публикации упоминается расовая лексика. Проверьте конкретную версию перед эфиром."
+    },
+    {
+      "artists": "Drake",
+      "title": "Wants and Needs",
+      "source": "https://tonedeaf.thebrag.com/girl-who-went-viral-for-rapping-lil-baby-lyrics-exposed-for-saying-n-word/",
+      "reason": "В публикации упоминается расовая лексика. Проверьте конкретную версию перед эфиром."
+    },
+    {
+      "artists": "Drake",
+      "title": "Wants and Needs (feat. Lil Baby)",
+      "source": "https://tonedeaf.thebrag.com/girl-who-went-viral-for-rapping-lil-baby-lyrics-exposed-for-saying-n-word/",
+      "reason": "В публикации упоминается расовая лексика. Проверьте конкретную версию перед эфиром.",
+      "aliasOf": "Drake — Wants and Needs"
+    },
+    {
+      "artists": "Moneybagg Yo",
+      "title": "Said Sum Remix",
+      "source": "https://www.dexerto.com/entertainment/tiktoker-jazlyn-apologizes-after-lip-syncing-racial-slur-1513791/",
+      "reason": "В публикации упоминается расовая лексика. Проверьте конкретную версию перед эфиром."
+    },
+    {
+      "artists": "Saweetie",
+      "title": "My Type",
+      "source": "https://www.capitalfm.com/internet/james-charles-is-over-party-n-word-song-cancelled/",
+      "reason": "В публикации упоминается расовая лексика. Проверьте конкретную версию перед эфиром."
+    },
+    {
+      "artists": "Nicki Minaj",
+      "title": "Super Bass",
+      "source": "https://www.republicworld.com/entertainment/k-pop-idol-yaebin-apologises-to-fans-after-using-the-n-word-on-live",
+      "reason": "В публикации упоминается расовая лексика. Проверьте конкретную версию перед эфиром."
+    },
+    {
+      "artists": "JOVE",
+      "title": "Пидарас",
+      "source": "https://music.apple.com/us/song/1684137875",
+      "reason": "Проверьте оскорбительную лексику в названии и её отображение в эфире."
+    },
+    {
+      "artists": "Ломовой",
+      "title": "Ваня - пидарас",
+      "source": "https://music.apple.com/us/song/1658106708",
+      "reason": "Проверьте оскорбительную лексику в названии и её отображение в эфире."
+    },
+    {
+      "artists": "brotan",
+      "title": "Лох, пидр!",
+      "source": "https://music.apple.com/us/song/1707240968",
+      "reason": "Проверьте оскорбительную лексику в названии и её отображение в эфире."
+    },
+    {
+      "artists": "FilliUp",
+      "title": "Лох, пидр (Censored Version)",
+      "source": "https://music.apple.com/us/song/1507769361",
+      "reason": "Проверьте оскорбительную лексику в названии и её отображение в эфире."
+    },
+    {
+      "artists": "Sasha Skul & Zerno",
+      "title": "Всё рэпперы - пидары",
+      "source": "https://music.apple.com/us/album/%D0%B2%D1%81%D1%91-%D1%80%D1%8D%D0%BF%D0%BF%D0%B5%D1%80%D1%8B-%D0%BF%D0%B8%D0%B4%D0%B0%D1%80%D1%8B/1518889430?i=1518889574",
+      "reason": "Проверьте оскорбительную лексику в названии и её отображение в эфире."
+    },
+    {
+      "artists": "Саша Скул, Зерно",
+      "title": "Всё рэпперы - пидары",
+      "source": "https://music.apple.com/us/album/%D0%B2%D1%81%D1%91-%D1%80%D1%8D%D0%BF%D0%BF%D0%B5%D1%80%D1%8B-%D0%BF%D0%B8%D0%B4%D0%B0%D1%80%D1%8B/1518889430?i=1518889574",
+      "reason": "Проверьте оскорбительную лексику в названии и её отображение в эфире.",
+      "aliasOf": "Sasha Skul & Zerno — Всё рэпперы - пидары"
+    },
+    {
+      "artists": "BIG RUSSIAN BOSS",
+      "title": "Ты пидр!",
+      "source": "https://www.youtube.com/watch?v=tE_N2D3t3eA",
+      "reason": "Проверьте оскорбительную лексику в названии и её отображение в эфире."
+    },
+    {
+      "artists": "Руж Янг",
+      "title": "Пидр",
+      "source": "https://www.youtube.com/watch?v=halxqhnTFyA",
+      "reason": "Проверьте оскорбительную лексику в названии и её отображение в эфире."
+    },
+    {
+      "artists": "SCHOKK",
+      "title": "Дессар пидарас",
+      "source": "https://www.youtube.com/watch?v=aZGaJJBcnds",
+      "reason": "Проверьте оскорбительную лексику в названии и её отображение в эфире."
     }
   ]
 }
