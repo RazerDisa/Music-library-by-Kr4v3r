@@ -1,1 +1,127 @@
-{"version":1,"tracks":[],"terms":[]}
+{
+  "version": 1,
+  "terms": [
+    "nigger",
+    "niggers",
+    "nigga",
+    "niggas",
+    "niggaz",
+    "faggot",
+    "faggots",
+    "kike",
+    "kikes",
+    "spic",
+    "spics",
+    "wetback",
+    "wetbacks",
+    "ниггер",
+    "ниггеры",
+    "ниггера",
+    "ниггеров",
+    "ниггером",
+    "ниггеру",
+    "нигга",
+    "нигги",
+    "пидор",
+    "пидоры",
+    "пидора",
+    "пидоров",
+    "пидором",
+    "пидорас",
+    "пидорасы",
+    "пидораса",
+    "пидорасов",
+    "педераст",
+    "педерасты",
+    "пидрилы",
+    "пидрила",
+    "хач",
+    "хачи",
+    "хачей",
+    "жиды"
+  ],
+  "tracks": [
+    {
+      "artists": "Jay-Z & Kanye West",
+      "title": "Ni**as In Paris",
+      "keys": [
+        "youtube:gG_dA32oH44"
+      ],
+      "action": "block",
+      "reason": "Словарь канала: выражение в названии, включая маскировку",
+      "source": "https://www.youtube.com/watch?v=gG_dA32oH44"
+    },
+    {
+      "artists": "YG",
+      "title": "My Nigga",
+      "keys": [
+        "youtube:MSrTnWDTdwI"
+      ],
+      "action": "block",
+      "reason": "Словарь канала: выражение в названии, включая маскировку",
+      "source": "https://www.youtube.com/watch?v=MSrTnWDTdwI"
+    },
+    {
+      "artists": "21 Savage & Metro Boomin",
+      "title": "Rich Nigga Shit",
+      "keys": [
+        "youtube:zlNCU09gzwc"
+      ],
+      "action": "block",
+      "reason": "Словарь канала: выражение в названии, включая маскировку",
+      "source": "https://www.youtube.com/watch?v=zlNCU09gzwc"
+    },
+    {
+      "artists": "Bobby Shmurda",
+      "title": "Hot N*gga",
+      "keys": [
+        "youtube:vJwKKKd2ZYE"
+      ],
+      "action": "block",
+      "reason": "Словарь канала: выражение в названии, включая маскировку",
+      "source": "https://www.youtube.com/watch?v=vJwKKKd2ZYE"
+    },
+    {
+      "artists": "Dr. Dre",
+      "title": "The Day The Niggaz Took Over",
+      "keys": [
+        "youtube:SaP1XL7rKH8"
+      ],
+      "action": "block",
+      "reason": "Словарь канала: выражение в названии, включая маскировку",
+      "source": "https://www.youtube.com/watch?v=SaP1XL7rKH8"
+    },
+    {
+      "artists": "N.W.A",
+      "title": "Real Niggaz",
+      "keys": [
+        "youtube:6-ihjmlTTeA"
+      ],
+      "action": "block",
+      "reason": "Словарь канала: выражение в названии, включая маскировку",
+      "source": "https://www.youtube.com/watch?v=6-ihjmlTTeA"
+    }
+  ],
+  "review": [
+    {
+      "artists": "Dire Straits",
+      "title": "Money for Nothing",
+      "source": "https://www.cbsc.ca/decisionsarchive/20-0910/20-0910-0818_PD_E.pdf"
+    },
+    {
+      "artists": "The Pogues",
+      "title": "Fairytale of New York",
+      "source": "https://www.rte.ie/entertainment/2020/1119/1179127-fairytale-of-new-york/"
+    },
+    {
+      "artists": "Eminem",
+      "title": "Fall",
+      "source": "https://pitchfork.com/news/eminem-says-homophobic-tyler-the-creator-diss-went-too-far/"
+    },
+    {
+      "artists": "Guns N' Roses",
+      "title": "One in a Million",
+      "source": "https://www.theguardian.com/music/2018/may/08/guns-n-roses-remove-song-homophobic-racist-language-one-million-reissue-album"
+    }
+  ]
+}

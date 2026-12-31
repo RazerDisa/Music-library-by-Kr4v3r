@@ -11,3 +11,10 @@ test('different artist',()=>assert.equal(check({...row,key:'other',artists:'Мо
 test('lyrics',()=>assert.equal(check({key:'new'},{lyrics:'Красный, флаг!'}).action,'block'))
 test('word boundary',()=>assert.equal(check({key:'new'},{lyrics:'красный флагман'}).action,'review'))
 test('duplicate',()=>assert.throws(()=>createGuard({...db,tracks:[row,row]})))
+const live=createGuard()
+test('exact ID even if renamed',()=>assert.equal(live({key:'youtube:gG_dA32oH44'}).action,'block'))
+test('RU and EN',()=>{
+  for(const lyrics of ['НИГГЕР!', 'FaGGoT','ни\u200bггер']) assert.equal(live({key:'yandex:1'},{lyrics}).action,'block')
+})
+test('variant requires review',()=>assert.equal(live({key:'vk:1',artists:'Dire Straits',title:'Money for Nothing (Radio Edit)'},{strict:false}).action,'review'))
+test('different band',()=>assert.equal(live({key:'vk:2',artists:'Other',title:'Fall'},{strict:false}).action,'unknown'))
