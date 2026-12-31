@@ -31,6 +31,70 @@
       "source": "https://www.youtube.com/watch?v=L_-38zOlUYI",
       "reason": "title-only",
       "decision": "pending"
+    },
+    {
+      "id": "hHXfCOjb3fk",
+      "title": "SZA - Love Galore (Official Video) ft. Travis Scott",
+      "artists": "SZAVEVO",
+      "source": "https://www.youtube.com/watch?v=hHXfCOjb3fk",
+      "reason": "similar-recording",
+      "decision": "pending"
+    },
+    {
+      "id": "0Em5cZFocQ0",
+      "title": "DaBaby - ROCKSTAR ft. Roddy Ricch (BLM Remix) ft. Roddy Ricch",
+      "artists": "DaBabyVEVO",
+      "source": "https://www.youtube.com/watch?v=0Em5cZFocQ0",
+      "reason": "similar-recording",
+      "decision": "pending"
+    },
+    {
+      "id": "mxFstYSbBmc",
+      "title": "DaBaby - ROCKSTAR ft. Roddy Ricch",
+      "artists": "DaBabyVEVO",
+      "source": "https://www.youtube.com/watch?v=mxFstYSbBmc",
+      "reason": "similar-recording",
+      "decision": "pending"
+    },
+    {
+      "id": "ryr75N0nki0",
+      "title": "Eminem - Walk On Water (Official Video)",
+      "artists": "EminemVEVO",
+      "source": "https://www.youtube.com/watch?v=ryr75N0nki0",
+      "reason": "similar-recording",
+      "decision": "pending"
+    },
+    {
+      "id": "6vwNcNOTVzY",
+      "title": "Kanye West - Gold Digger ft. Jamie Foxx",
+      "artists": "KanyeWestVEVO",
+      "source": "https://www.youtube.com/watch?v=6vwNcNOTVzY",
+      "reason": "similar-recording",
+      "decision": "pending"
+    },
+    {
+      "id": "_ydMlTassYc",
+      "title": "Empire State Of Mind",
+      "artists": "JAŸ-Z - Topic",
+      "source": "https://www.youtube.com/watch?v=_ydMlTassYc",
+      "reason": "title-only",
+      "decision": "pending"
+    },
+    {
+      "id": "WkvgKlxhJ3A",
+      "title": "Freaky Friday",
+      "artists": "Aqua - Topic",
+      "source": "https://www.youtube.com/watch?v=WkvgKlxhJ3A",
+      "reason": "title-only",
+      "decision": "pending"
+    },
+    {
+      "id": "aZla1ttZHaw",
+      "title": "Lil Dicky  - Freaky Friday feat. Chris Brown (Official Music Video)",
+      "artists": "Lil Dicky",
+      "source": "https://www.youtube.com/watch?v=aZla1ttZHaw",
+      "reason": "similar-recording",
+      "decision": "pending"
     }
   ],
   "rejected": []
