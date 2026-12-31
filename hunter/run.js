@@ -1,3 +1,4 @@
+import {mobile} from './mobile.js'
 import {inbox} from './inbox.js'
 import fs from 'node:fs'
 import {merge} from './core.js'
@@ -20,5 +21,6 @@ if(!stats.searches&&!result.added&&queue.rejected.length===read('hunter/quaranti
 if(!process.argv.includes('--dry-run')){
   write('catalog.json',catalog)
   write('hunter/quarantine.json',queue)
+  fs.writeFileSync('hunter/MOBILE.md',mobile(fs.readFileSync('hunter/quarantine.json','utf8')))
   for(const file of batches) fs.unlinkSync(file)
 }
