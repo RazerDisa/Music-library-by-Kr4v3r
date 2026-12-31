@@ -1,22 +1,6 @@
 {
-  "sha": "1eed5812bf2a54864c413c6cb0cbb6dae8559626",
+  "sha": "6390841667ab779f4ce99dc8292e898ddb7419e3",
   "pending": [
-    {
-      "id": "T4ZwNaOEviQ",
-      "title": "2Pac - Made N*ggaz Ft. Bone Thugs, Eazy E & Gangsta Dresta (DJ Armz)",
-      "artists": "Nozzy-E",
-      "source": "https://www.youtube.com/watch?v=T4ZwNaOEviQ",
-      "reason": "mask",
-      "decision": "pending"
-    },
-    {
-      "id": "JRDgihVDEko",
-      "title": "Dire Straits - Money For Nothing",
-      "artists": "Destin D'Silva",
-      "source": "https://www.youtube.com/watch?v=JRDgihVDEko",
-      "reason": "similar-recording",
-      "decision": "pending"
-    },
     {
       "id": "wTP2RUD_cL0",
       "title": "Dire Straits - Money For Nothing (Official Music Video)",
