@@ -79,6 +79,30 @@
       "source": "https://www.youtube.com/watch?v=aZla1ttZHaw",
       "reason": "similar-recording",
       "decision": "pending"
+    },
+    {
+      "id": "x5c2iRHlAHA",
+      "title": "Saweetie - My Type [Official Music Video]",
+      "artists": "Official Saweetie",
+      "source": "https://www.youtube.com/watch?v=x5c2iRHlAHA",
+      "reason": "similar-recording",
+      "decision": "pending"
+    },
+    {
+      "id": "4JipHEz53sU",
+      "title": "Nicki Minaj - Super Bass (Official Video)",
+      "artists": "NickiMinajAtVEVO",
+      "source": "https://www.youtube.com/watch?v=4JipHEz53sU",
+      "reason": "similar-recording",
+      "decision": "pending"
+    },
+    {
+      "id": "lKyYeghtfXc",
+      "title": "Wants and Needs",
+      "artists": "Drake - Topic",
+      "source": "https://www.youtube.com/watch?v=lKyYeghtfXc",
+      "reason": "similar-recording",
+      "decision": "pending"
     }
   ],
   "rejected": [
