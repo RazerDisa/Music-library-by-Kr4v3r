@@ -9,14 +9,6 @@
       "decision": "pending"
     },
     {
-      "id": "JRDgihVDEko",
-      "title": "Dire Straits - Money For Nothing",
-      "artists": "Destin D'Silva",
-      "source": "https://www.youtube.com/watch?v=JRDgihVDEko",
-      "reason": "similar-recording",
-      "decision": "pending"
-    },
-    {
       "id": "wTP2RUD_cL0",
       "title": "Dire Straits - Money For Nothing (Official Music Video)",
       "artists": "Dire Straits",
@@ -97,5 +89,7 @@
       "decision": "pending"
     }
   ],
-  "rejected": []
+  "rejected": [
+    "JRDgihVDEko"
+  ]
 }
