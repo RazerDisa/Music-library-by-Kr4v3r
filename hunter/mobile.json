@@ -1,5 +1,5 @@
 {
-  "sha": "1ea7e09a6a14b6e028888a46e862dc3c3c4e8d39",
+  "sha": "7093b4875f3bd6b9204def015ad5a9bc41133f17",
   "pending": [
     {
       "id": "wTP2RUD_cL0",
@@ -102,6 +102,46 @@
       "title": "Wants and Needs",
       "artists": "Drake - Topic",
       "source": "https://www.youtube.com/watch?v=lKyYeghtfXc",
+      "reason": "similar-recording",
+      "decision": "pending"
+    },
+    {
+      "id": "8Gv0H-vPoDc",
+      "title": "\"Weird Al\" Yankovic - Word Crimes (Official 4K Video)",
+      "artists": "alyankovicVEVO",
+      "source": "https://www.youtube.com/watch?v=8Gv0H-vPoDc",
+      "reason": "similar-recording",
+      "decision": "pending"
+    },
+    {
+      "id": "Ee_uujKuJMI",
+      "title": "Green Day - American Idiot [Official Music Video] [4K Upgrade]",
+      "artists": "Green Day",
+      "source": "https://www.youtube.com/watch?v=Ee_uujKuJMI",
+      "reason": "similar-recording",
+      "decision": "pending"
+    },
+    {
+      "id": "XbGs_qK2PQA",
+      "title": "Eminem - Rap God (Explicit)",
+      "artists": "EminemVEVO",
+      "source": "https://www.youtube.com/watch?v=XbGs_qK2PQA",
+      "reason": "similar-recording",
+      "decision": "pending"
+    },
+    {
+      "id": "MfTbHITdhEI",
+      "title": "Eminem - Fall (Official Music Video)",
+      "artists": "EminemVEVO",
+      "source": "https://www.youtube.com/watch?v=MfTbHITdhEI",
+      "reason": "similar-recording",
+      "decision": "pending"
+    },
+    {
+      "id": "j9jbdgZidu8",
+      "title": "The Pogues -  Fairytale Of New York (Official Video) [HD]",
+      "artists": "The Pogues",
+      "source": "https://www.youtube.com/watch?v=j9jbdgZidu8",
       "reason": "similar-recording",
       "decision": "pending"
     }

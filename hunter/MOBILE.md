@@ -1,4 +1,4 @@
-# HUNTER · Карантин (13)
+# HUNTER · Карантин (18)
 
 Нажми на название, чтобы открыть YouTube. Для решения войди в GitHub через браузер. Проверь заполненный файл и подтверди **Commit changes** в ветке **main**. Если файл пуст, не сохраняй его.
 
@@ -8,7 +8,7 @@
 
 Dire Straits · Похожая версия
 
-[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-eee9a0782a93ed48.json&value=%7B%22sha%22%3A%221ea7e09a6a14b6e028888a46e862dc3c3c4e8d39%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22wTP2RUD_cL0%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-29d7a8a9f01e9671.json&value=%7B%22sha%22%3A%221ea7e09a6a14b6e028888a46e862dc3c3c4e8d39%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22wTP2RUD_cL0%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
+[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-3894b6839ab7dde7.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22wTP2RUD_cL0%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-0f3d5b1b4ed4ef86.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22wTP2RUD_cL0%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
 
 ---
 
@@ -16,7 +16,7 @@ Dire Straits · Похожая версия
 
 bro2real · Совпало только название
 
-[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-488ac75d53f5d2d4.json&value=%7B%22sha%22%3A%221ea7e09a6a14b6e028888a46e862dc3c3c4e8d39%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22L_-38zOlUYI%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-04012fb6e9875ef5.json&value=%7B%22sha%22%3A%221ea7e09a6a14b6e028888a46e862dc3c3c4e8d39%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22L_-38zOlUYI%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
+[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-aa742060ef5ce06d.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22L_-38zOlUYI%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-54e6b2d236ed1fc2.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22L_-38zOlUYI%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
 
 ---
 
@@ -24,7 +24,7 @@ bro2real · Совпало только название
 
 SZAVEVO · Похожая версия
 
-[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-3b2d263c40564088.json&value=%7B%22sha%22%3A%221ea7e09a6a14b6e028888a46e862dc3c3c4e8d39%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22hHXfCOjb3fk%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-68e4b365368bdfc0.json&value=%7B%22sha%22%3A%221ea7e09a6a14b6e028888a46e862dc3c3c4e8d39%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22hHXfCOjb3fk%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
+[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-00a3c111a14ed440.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22hHXfCOjb3fk%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-8c1a3abeb0e65ea8.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22hHXfCOjb3fk%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
 
 ---
 
@@ -32,7 +32,7 @@ SZAVEVO · Похожая версия
 
 DaBabyVEVO · Похожая версия
 
-[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-d81af0b8e9816c8c.json&value=%7B%22sha%22%3A%221ea7e09a6a14b6e028888a46e862dc3c3c4e8d39%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%220Em5cZFocQ0%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-79cbd4c9f224169f.json&value=%7B%22sha%22%3A%221ea7e09a6a14b6e028888a46e862dc3c3c4e8d39%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%220Em5cZFocQ0%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
+[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-3db81778cfaaefb7.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%220Em5cZFocQ0%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-ae3a9733136becbb.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%220Em5cZFocQ0%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
 
 ---
 
@@ -40,7 +40,7 @@ DaBabyVEVO · Похожая версия
 
 DaBabyVEVO · Похожая версия
 
-[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-2d1da1ffb2b0e2d2.json&value=%7B%22sha%22%3A%221ea7e09a6a14b6e028888a46e862dc3c3c4e8d39%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22mxFstYSbBmc%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-2dc39f04ee782e35.json&value=%7B%22sha%22%3A%221ea7e09a6a14b6e028888a46e862dc3c3c4e8d39%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22mxFstYSbBmc%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
+[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-166d527773b31546.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22mxFstYSbBmc%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-ef94cb6cc58f1940.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22mxFstYSbBmc%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
 
 ---
 
@@ -48,7 +48,7 @@ DaBabyVEVO · Похожая версия
 
 EminemVEVO · Похожая версия
 
-[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-19c14e8cf080ced3.json&value=%7B%22sha%22%3A%221ea7e09a6a14b6e028888a46e862dc3c3c4e8d39%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22ryr75N0nki0%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-b5c16fe8189efeff.json&value=%7B%22sha%22%3A%221ea7e09a6a14b6e028888a46e862dc3c3c4e8d39%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22ryr75N0nki0%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
+[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-96cc47a9010023dc.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22ryr75N0nki0%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-916924727443b720.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22ryr75N0nki0%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
 
 ---
 
@@ -56,7 +56,7 @@ EminemVEVO · Похожая версия
 
 KanyeWestVEVO · Похожая версия
 
-[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-0cb829153a4731cc.json&value=%7B%22sha%22%3A%221ea7e09a6a14b6e028888a46e862dc3c3c4e8d39%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%226vwNcNOTVzY%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-910f25a2982dc934.json&value=%7B%22sha%22%3A%221ea7e09a6a14b6e028888a46e862dc3c3c4e8d39%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%226vwNcNOTVzY%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
+[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-f3ee533b42c14129.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%226vwNcNOTVzY%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-e5c97ee198a6f281.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%226vwNcNOTVzY%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
 
 ---
 
@@ -64,7 +64,7 @@ KanyeWestVEVO · Похожая версия
 
 JAŸ&#45;Z &#45; Topic · Совпало только название
 
-[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-66911f92c50faa91.json&value=%7B%22sha%22%3A%221ea7e09a6a14b6e028888a46e862dc3c3c4e8d39%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22_ydMlTassYc%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-49d6527e4a090061.json&value=%7B%22sha%22%3A%221ea7e09a6a14b6e028888a46e862dc3c3c4e8d39%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22_ydMlTassYc%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
+[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-5f5ef07d131e41bc.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22_ydMlTassYc%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-122f1f963de29bed.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22_ydMlTassYc%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
 
 ---
 
@@ -72,7 +72,7 @@ JAŸ&#45;Z &#45; Topic · Совпало только название
 
 Aqua &#45; Topic · Совпало только название
 
-[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-6587ec0918403a3b.json&value=%7B%22sha%22%3A%221ea7e09a6a14b6e028888a46e862dc3c3c4e8d39%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22WkvgKlxhJ3A%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-4d643aa4a9a277a3.json&value=%7B%22sha%22%3A%221ea7e09a6a14b6e028888a46e862dc3c3c4e8d39%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22WkvgKlxhJ3A%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
+[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-3df0ac741b31b431.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22WkvgKlxhJ3A%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-b596248528ff54b5.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22WkvgKlxhJ3A%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
 
 ---
 
@@ -80,7 +80,7 @@ Aqua &#45; Topic · Совпало только название
 
 Lil Dicky · Похожая версия
 
-[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-9e7cc12667dfe41c.json&value=%7B%22sha%22%3A%221ea7e09a6a14b6e028888a46e862dc3c3c4e8d39%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22aZla1ttZHaw%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-69cc7581e6a80184.json&value=%7B%22sha%22%3A%221ea7e09a6a14b6e028888a46e862dc3c3c4e8d39%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22aZla1ttZHaw%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
+[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-bdb6874121335b45.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22aZla1ttZHaw%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-7450199a74f8bf72.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22aZla1ttZHaw%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
 
 ---
 
@@ -88,7 +88,7 @@ Lil Dicky · Похожая версия
 
 Official Saweetie · Похожая версия
 
-[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-d3555a9867c1765b.json&value=%7B%22sha%22%3A%221ea7e09a6a14b6e028888a46e862dc3c3c4e8d39%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22x5c2iRHlAHA%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-ef982ee3e71705ed.json&value=%7B%22sha%22%3A%221ea7e09a6a14b6e028888a46e862dc3c3c4e8d39%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22x5c2iRHlAHA%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
+[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-4e577bbec3febabc.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22x5c2iRHlAHA%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-b8b65dbf398b8dfa.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22x5c2iRHlAHA%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
 
 ---
 
@@ -96,7 +96,7 @@ Official Saweetie · Похожая версия
 
 NickiMinajAtVEVO · Похожая версия
 
-[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-705bcf215c2d48b4.json&value=%7B%22sha%22%3A%221ea7e09a6a14b6e028888a46e862dc3c3c4e8d39%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%224JipHEz53sU%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-80c5da40e697d6bc.json&value=%7B%22sha%22%3A%221ea7e09a6a14b6e028888a46e862dc3c3c4e8d39%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%224JipHEz53sU%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
+[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-df9ad872851f5eaa.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%224JipHEz53sU%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-3f10a74e1216da3c.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%224JipHEz53sU%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
 
 ---
 
@@ -104,6 +104,46 @@ NickiMinajAtVEVO · Похожая версия
 
 Drake &#45; Topic · Похожая версия
 
-[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-4f9372aee5e16550.json&value=%7B%22sha%22%3A%221ea7e09a6a14b6e028888a46e862dc3c3c4e8d39%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22lKyYeghtfXc%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-b5b9353873658360.json&value=%7B%22sha%22%3A%221ea7e09a6a14b6e028888a46e862dc3c3c4e8d39%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22lKyYeghtfXc%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
+[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-cded4af907970482.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22lKyYeghtfXc%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-e9ec66085296db27.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22lKyYeghtfXc%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
+
+---
+
+### [▶ &#34;Weird Al&#34; Yankovic &#45; Word Crimes &#40;Official 4K Video&#41;](https://www.youtube.com/watch?v=8Gv0H-vPoDc)
+
+alyankovicVEVO · Похожая версия
+
+[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-64dd2ce3897fc067.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%228Gv0H-vPoDc%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-36d07fdb53e5a872.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%228Gv0H-vPoDc%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
+
+---
+
+### [▶ Green Day &#45; American Idiot &#91;Official Music Video&#93; &#91;4K Upgrade&#93;](https://www.youtube.com/watch?v=Ee_uujKuJMI)
+
+Green Day · Похожая версия
+
+[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-beb45c446e7a94d3.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22Ee_uujKuJMI%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-85143d5bc40f3881.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22Ee_uujKuJMI%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
+
+---
+
+### [▶ Eminem &#45; Rap God &#40;Explicit&#41;](https://www.youtube.com/watch?v=XbGs_qK2PQA)
+
+EminemVEVO · Похожая версия
+
+[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-2f74ff36b105f29c.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22XbGs_qK2PQA%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-a1c776079029e319.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22XbGs_qK2PQA%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
+
+---
+
+### [▶ Eminem &#45; Fall &#40;Official Music Video&#41;](https://www.youtube.com/watch?v=MfTbHITdhEI)
+
+EminemVEVO · Похожая версия
+
+[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-a53bd97ff208f8bd.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22MfTbHITdhEI%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-05b860fd4c766492.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22MfTbHITdhEI%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
+
+---
+
+### [▶ The Pogues &#45;  Fairytale Of New York &#40;Official Video&#41; &#91;HD&#93;](https://www.youtube.com/watch?v=j9jbdgZidu8)
+
+The Pogues · Похожая версия
+
+[🔴 Заблокировать](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-9c5e239ef44b6528.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22j9jbdgZidu8%22%2C%22decision%22%3A%22block%22%7D%5D%7D)　 [🟢 Отклонить](https://github.com/RazerDisa/Music-library-by-Kr4v3r/new/main?filename=hunter/batch-12cc583b38e93f03.json&value=%7B%22sha%22%3A%227093b4875f3bd6b9204def015ad5a9bc41133f17%22%2C%22decisions%22%3A%5B%7B%22id%22%3A%22j9jbdgZidu8%22%2C%22decision%22%3A%22reject%22%7D%5D%7D)
 
 ---
