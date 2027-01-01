@@ -143,6 +143,46 @@
       "source": "https://www.youtube.com/watch?v=j9jbdgZidu8",
       "reason": "similar-recording",
       "decision": "pending"
+    },
+    {
+      "id": "IxEMShxSz2o",
+      "title": "Korn - Faget (HD)",
+      "artists": "LiveNuMetal",
+      "source": "https://www.youtube.com/watch?v=IxEMShxSz2o",
+      "reason": "similar-recording",
+      "decision": "pending"
+    },
+    {
+      "id": "H58vbez_m4E",
+      "title": "Kendrick Lamar - Not Like Us",
+      "artists": "KendrickLamarVEVO",
+      "source": "https://www.youtube.com/watch?v=H58vbez_m4E",
+      "reason": "similar-recording",
+      "decision": "pending"
+    },
+    {
+      "id": "phLb_SoPBlA",
+      "title": "Not Like Us",
+      "artists": "Kendrick Lamar - Topic",
+      "source": "https://www.youtube.com/watch?v=phLb_SoPBlA",
+      "reason": "similar-recording",
+      "decision": "pending"
+    },
+    {
+      "id": "T6eK-2OQtew",
+      "title": "Not Like Us",
+      "artists": "Kendrick Lamar",
+      "source": "https://www.youtube.com/watch?v=T6eK-2OQtew",
+      "reason": "similar-recording",
+      "decision": "pending"
+    },
+    {
+      "id": "PEGccV-NOm8",
+      "title": "Cardi B - Bodak Yellow [OFFICIAL MUSIC VIDEO]",
+      "artists": "Cardi B",
+      "source": "https://www.youtube.com/watch?v=PEGccV-NOm8",
+      "reason": "similar-recording",
+      "decision": "pending"
     }
   ],
   "rejected": [
